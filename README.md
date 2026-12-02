@@ -1,8 +1,10 @@
 # Castelo do Juramento · Crônicas do Eclipse Eterno
 
-Metroidvania gótico de ação e exploração feito em Godot. Como Aren, o último cavaleiro jurado, explore o Castelo de Valdris e enfrente os guardiões do Trono.
+A demo começa no Portão do Juramento. Jogue como Aren, explore as oito salas da Galeria de Entrada e enfrente o Guardião do Juramento.
 
-- [Jogar no navegador](https://spiritstonesrafa.itch.io/castelo-do-juramento) — clique em **Run game** na página oficial.
-- [Baixar para Windows ou Android](https://spiritstonesrafa.itch.io/castelo-do-juramento#download) — selecione **Download Now** na mesma página.
+- [Jogar a demo no navegador](https://spiritstonesrafa-ux.github.io/castelo-do-juramento-demo/jogar/)
+- [Jogar ou baixar o jogo completo no itch.io](https://spiritstonesrafa.itch.io/castelo-do-juramento)
 
-Este repositório mantém a página pública de apresentação. A versão jogável é hospedada pelo autor no itch.io.
+A demo usa os controles do jogo original. Consulte **Comandos do Jogo** no menu. O progresso da demo usa um espaço de salvamento separado.
+
+Feito com Godot 4.7.2. [Licença do Godot](GODOT-LICENSE.txt) · [Avisos de terceiros](GODOT-COPYRIGHT.txt).

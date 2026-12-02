@@ -25,3 +25,4 @@ h1 { margin: .2em 0; font: clamp(2.5rem, 10vw, 6rem)/1 Georgia, serif; }
 .play:hover { background: #fff1db; }
 .play:focus-visible { outline: 3px solid white; outline-offset: 4px; }
 .help { color: #dac9cd; }
+.official { color: #f2ca9c; }
