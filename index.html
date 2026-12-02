@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Sentinela · Demo do Castelo do Juramento</title>
+<link rel="stylesheet" href="style.css">
+<script src="game.js" defer></script>
+</head>
+<body>
+<main>
+<header><p class="label">CASTELO DO JURAMENTO</p><h1>A Sentinela</h1><p>Recolha os três selos e alcance o portão antes que a sentinela alcance você.</p></header>
+<section aria-label="Jogo">
+<p id="status" role="status"></p>
+<div id="board" role="img" aria-label="Mapa do castelo"></div>
+<div class="actions">
+<div class="pad" aria-label="Controles de movimento">
+<button data-move="up" aria-label="Subir">↑</button>
+<button data-move="left" aria-label="Esquerda">←</button>
+<button data-move="down" aria-label="Descer">↓</button>
+<button data-move="right" aria-label="Direita">→</button>
+</div>
+<button id="restart">Reiniciar</button>
+</div>
+<p class="help">Setas ou WASD para mover. A sentinela avança a cada dois passos. R reinicia.</p>
+</section>
+</main>
+</body>
+</html>
