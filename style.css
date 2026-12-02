@@ -1,22 +1,27 @@
 * { box-sizing: border-box; }
-body { margin: 0; background: radial-gradient(ellipse at top, #292124, #101116 72%); color: #f3e5d9; min-height: 100vh; font: 1rem/1.5 system-ui, sans-serif; }
-main { width: min(100% - 2rem, 43rem); margin: auto; padding: clamp(1rem, 5vh, 3rem) 0; }
-header { text-align: center; }
-h1 { font: clamp(3rem, 10vw, 5.5rem)/1 Georgia, serif; margin: .15em 0; }
-.label { letter-spacing: .22em; font-size: .75rem; color: #ffca80; font-weight: 700; }
-section { margin-top: 1.5rem; padding: clamp(.6rem, 3vw, 1.25rem); background: #181a22; border: 1px solid #51433d; border-radius: .7rem; }
-#status { margin: 0 0 .65rem; color: #ffcf91; font-weight: 700; min-height: 1.5em; }
-#board { display: grid; grid-template-columns: repeat(11, 1fr); gap: 2px; padding: 3px; background: #0b0c10; }
-.cell { aspect-ratio: 1; display: grid; place-items: center; color: #ffc16b; font-size: clamp(.8rem, 4vw, 1.8rem); line-height: 1; background: #252731; }
-.wall { background: repeating-linear-gradient(160deg, #45404a 0 43%, #393641 44% 50%); }
-.player { color: #a1efd7; background: #234740; }
-.guard { color: #ff9a9a; background: #592e39; }
-.gate { background: #5c4130; }
-.open { background: #326350; color: #e1ffbb; }
-.actions { display: flex; justify-content: space-between; gap: .5rem; align-items: end; margin-top: .8rem; }
-.pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: .25rem; }
-.pad :first-child { grid-area: 1 / 2; }
-.pad :nth-child(2) { grid-area: 2 / 1; }
-button { color: inherit; background: #34303d; border: 1px solid #786272; border-radius: .3rem; min-width: 2.65rem; min-height: 2.65rem; padding: 0 .6rem; cursor: pointer; font: inherit; }
-button:hover, button:focus-visible { background: #573e54; }
-.help { margin: .6rem 0 0; font-size: .84rem; color: #d0c0bf; }
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  margin: 0;
+  padding: 2rem;
+  color: #f6eadf;
+  background: radial-gradient(ellipse at 50% 10%, #38252d, #121017 66%);
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+main { width: min(100%, 46rem); text-align: center; }
+main p { max-width: 38rem; margin-inline: auto; }
+.subtitle { color: #f2ca9c; letter-spacing: .12em; text-transform: uppercase; }
+h1 { margin: .2em 0; font: clamp(2.5rem, 10vw, 6rem)/1 Georgia, serif; }
+.play {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: .7em 1.4em;
+  border-radius: .25rem;
+  background: #f2ca9c;
+  color: #22151a;
+  font-weight: 700;
+}
+.play:hover { background: #fff1db; }
+.play:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+.help { color: #dac9cd; }

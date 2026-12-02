@@ -1,8 +1,8 @@
-# A Sentinela
+# Castelo do Juramento · Crônicas do Eclipse Eterno
 
-Demo técnica independente de Castelo do Juramento. Abra `index.html` em um navegador para jogar.
+Metroidvania gótico de ação e exploração feito em Godot. Como Aren, o último cavaleiro jurado, explore o Castelo de Valdris e enfrente os guardiões do Trono.
 
-Recolha os três selos e chegue ao portão. A sentinela calcula o caminho mais curto até você a cada dois passos. Use as setas, WASD ou os botões da tela. Pressione R para reiniciar.
+- [Jogar no navegador](https://spiritstonesrafa.itch.io/castelo-do-juramento) — clique em **Run game** na página oficial.
+- [Baixar para Windows ou Android](https://spiritstonesrafa.itch.io/castelo-do-juramento#download) — selecione **Download Now** na mesma página.
 
-Implementada em HTML, CSS e JavaScript, sem dependências. O mapa, as regras e os elementos gráficos foram criados para esta demo. Os símbolos usam a fonte do sistema.
-
+Este repositório mantém a página pública de apresentação. A versão jogável é hospedada pelo autor no itch.io.
